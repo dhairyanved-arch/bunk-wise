@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.pyc
+# built file; site/index.html is the same thing and is committed
+dist/
+# keep anything personal out of the project
+private/
+.env
