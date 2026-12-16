@@ -1,5 +1,7 @@
 # Bunk Wise
 
+**Open the app: <https://dhairyanved-arch.github.io/bunk-wise/>**
+
 A free attendance, expenses and assignments tracker for students. It tells you how many classes you can still miss and stay above your attendance target.
 
 - **No account, no server.** Everything you enter is stored in your own browser and is never uploaded, unless you choose the optional AI timetable import, which sends the pictures you pick to the AI provider you choose.
@@ -27,7 +29,9 @@ Light and dark mode, and text sizes, are built in.
 
 ## Try it
 
-Download [`site/index.html`](site/index.html) and double-click it. The whole app is in that one file.
+Open <https://dhairyanved-arch.github.io/bunk-wise/> on your phone or computer. On an iPhone, use Safari, tap Share, then **Add to Home Screen**, and always open it from there.
+
+To keep a copy on a computer instead, download [`site/index.html`](site/index.html) and double-click it. The whole app is in that one file.
 
 To run the installable version locally (this one uses a service worker, so it needs a web address, not a file):
 
@@ -60,7 +64,7 @@ How it works: `source/Bunk_Wise_base.html` is the starting app. Each file in `to
 
 ## Deploy
 
-See [docs/DEPLOY.md](docs/DEPLOY.md) (Cloudflare Pages, free, no build step needed).
+The app is hosted on GitHub Pages. See [docs/DEPLOY.md](docs/DEPLOY.md) for how to publish an update.
 
 ## Things to know
 

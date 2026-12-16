@@ -51,5 +51,7 @@ open(os.path.join(SITE, '_headers'), 'w').write("""/*
 /sw.js
   Cache-Control: no-cache
 """)
+# GitHub Pages: serve the files exactly as they are
+open(os.path.join(SITE, '.nojekyll'), 'w').close()
 for f in sorted(os.listdir(SITE)):
     print(f'{os.path.getsize(os.path.join(SITE, f)):>8}  {f}')

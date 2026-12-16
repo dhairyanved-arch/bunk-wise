@@ -1,29 +1,23 @@
-# Deploying to Cloudflare Pages
+# Publishing an update
 
-The `site/` folder is the finished website. It needs no build step. Pick **one** of the two options below.
-They are exclusive: Cloudflare does not let a project made by drag and drop switch to GitHub later.
+The app is live at <https://dhairyanved-arch.github.io/bunk-wise/>. GitHub Pages serves it from the `gh-pages` branch, which is a copy of the `site/` folder.
 
-## Option A: connect this GitHub repository (recommended)
+1. Change the `CACHE` name in `tools/make_site.py`, so phones pick up the new version.
+2. Rebuild:
 
-Every push to the main branch then publishes automatically, with nothing to upload by hand.
+   ```bash
+   python3 tools/build.py && python3 tools/make_site.py
+   ```
 
-1. Sign in at <https://dash.cloudflare.com>.
-2. Open **Workers & Pages**, choose **Create application**, then **Pages**, then **Connect to Git**.
-3. Allow Cloudflare to read this repository and select it.
-4. Project name: `bunk-wise`. Production branch: `main`.
-5. Build command: leave empty. Build output directory: `site`.
-6. **Save and Deploy**. The site will be at `https://bunk-wise.pages.dev`.
+3. Commit the changes and push `main` as usual.
+4. Publish the `site/` folder:
 
-## Option B: drag and drop (no GitHub needed)
+   ```bash
+   git subtree push --prefix site origin gh-pages
+   ```
 
-1. In **Workers & Pages**, choose **Create application**, **Get started**, then **Drag and drop your files**.
-2. Name the project `bunk-wise`, drag the whole `site/` folder in, then **Deploy site**.
-3. To update later: open the project, choose **Create a new deployment**, and drag the new `site/` folder in.
+The live page updates a minute or two later.
 
-## After the first deploy
+## Keep the address the same
 
-- Open the address on a phone and a computer and go through the welcome and setup.
-- To release an update: run `python3 tools/build.py` and `python3 tools/make_site.py`, change the `CACHE` name in `tools/make_site.py` (so phones pick up the new version), then push (Option A) or upload (Option B).
-- Keep the address the same forever. People's data is stored under it.
-
-Docs: <https://developers.cloudflare.com/pages/get-started/direct-upload/>
+Everyone's data is stored in their own browser under this address. If the address changes (a new repository name, a new username or another host), their data stays behind at the old one. They would have to move it themselves with a backup file or link.
