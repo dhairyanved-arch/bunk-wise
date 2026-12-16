@@ -5,7 +5,7 @@ import json, os, shutil
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(HERE, 'site')
-CACHE = 'bunkwise-2026-12-16a'
+CACHE = 'bunkwise-2026-12-04a'
 
 os.makedirs(SITE, exist_ok=True)
 shutil.copyfile(os.path.join(HERE, 'dist', 'Bunk_Wise.html'), os.path.join(SITE, 'index.html'))

@@ -234,7 +234,7 @@ header .brand img,#onb-card>div:first-child.flex img,#bwl img.lg,#splash .lg img
 exec(open(HERE + 'tools/public_patch.py', encoding='utf-8').read())   # blank version: setup wizard first, guided backup / move-device flow
 exec(open(HERE + 'tools/as_patch.py', encoding='utf-8').read())   # assignments section, all builds
 exec(open(HERE + 'tools/home_patch.py', encoding='utf-8').read())   # home page, sample data, all builds
-exec(open(HERE + 'tools/wizard_patch.py', encoding='utf-8').read())   # first run: straight into the manual setup wizard
+exec(open(HERE + 'tools/start_patch.py', encoding='utf-8').read())   # first-run welcome + getting-started checklist
 exec(open(HERE + 'tools/hv_patch.py', encoding='utf-8').read())   # visual layer, all builds
 t = rep(t, '</style>\n</head>', '</style>\n' + CSS + '\n</head>', label='css inject')
 
