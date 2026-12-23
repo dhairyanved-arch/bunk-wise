@@ -236,6 +236,7 @@ exec(open(HERE + 'tools/as_patch.py', encoding='utf-8').read())   # assignments 
 exec(open(HERE + 'tools/home_patch.py', encoding='utf-8').read())   # home page, sample data, all builds
 exec(open(HERE + 'tools/start_patch.py', encoding='utf-8').read())   # first-run welcome + getting-started checklist
 exec(open(HERE + 'tools/hv_patch.py', encoding='utf-8').read())   # visual layer, all builds
+exec(open(HERE + 'tools/pt_patch.py', encoding='utf-8').read())   # Pointer section (SGPA calculator)
 t = rep(t, '</style>\n</head>', '</style>\n' + CSS + '\n</head>', label='css inject')
 
 # ---------- 13. outer loader: phone viewport, clear messages instead of a stuck screen ----------
